@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Projets | KAMIS CI-SA</title>
+    <meta name="description" content="Découvrez les projets phares de KAMIS CI-SA : Bolo Est, Davo, Anguededou. Des réalisations concrètes, structurées et mesurables en Côte d'Ivoire.">
+    <meta property="og:title" content="Nos Projets | KAMIS CI-SA">
+    <meta property="og:description" content="Des réalisations concrètes, structurées et mesurables sur le terrain.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="logo-kamis.jpg" type="image/jpeg">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" aria-label="Accueil KAMIS CI-SA">
+                <img src="logo-kamis.jpg" alt="Logo KAMIS CI-SA">
+            </a>
+            <nav class="nav-links" id="nav-links" aria-label="Navigation principale">
+                <a href="index.html">Accueil</a>
+                <a href="apropos.html">Institution</a>
+                <a href="expertises.html">Expertises</a>
+                <a href="projets.html" class="active" aria-current="page">Projets</a>
+                <a href="actualites.html">Actualités</a>
+                <a href="contact.html" class="nav-btn">Contact</a>
+            </nav>
+            <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1>Nos Projets Phares</h1>
+            <p>Des réalisations concrètes, structurées et mesurables sur le terrain.</p>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="grid-3">
+                <div class="project-card reveal">
+                    <img src="projet-bolo-est.jpg" alt="Projet Bolo Est" loading="lazy">
+                    <div class="project-overlay">
+                        <span>En cours de développement</span>
+                        <h3>Projet BOLO EST</h3>
+                    </div>
+                </div>
+                <div class="project-card reveal reveal-delay-1">
+                    <img src="https://images.unsplash.com/photo-1589923188900-85dae523342b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Projet Davo" loading="lazy">
+                    <div class="project-overlay">
+                        <span>Zone d'exploitation</span>
+                        <h3>Projet DAVO</h3>
+                    </div>
+                </div>
+                <div class="project-card reveal reveal-delay-2">
+                    <img src="https://images.unsplash.com/photo-1589923188900-85dae523342b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Projet Anguededou" loading="lazy">
+                    <div class="project-overlay">
+                        <span>Réserve forestière</span>
+                        <h3>Projet ANGUEDEDOU</h3>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section engagement environnemental -->
+            <div class="engagement-section reveal">
+                <div class="engagement-text">
+                    <h2>Engagement environnemental</h2>
+                    <div class="separator-or"></div>
+                    <p>Chaque projet intègre une dimension environnementale forte, avec des actions concrètes de reboisement et de protection des ressources naturelles.</p>
+                    <p class="engagement-quote">"Chaque hectare planté est pensé pour contribuer positivement au climat, aux sols et aux communautés."</p>
+                </div>
+                <div class="engagement-image" role="img" aria-label="Forêt reboisée par KAMIS CI-SA"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">KAMIS <span>CI-SA</span></div>
+            <p>&copy; 2026 KAMIS CI-SA. Tous droits réservés.</p>
+            <div class="social-links">
+                <a href="https://www.facebook.com/Kamiscisa" target="_blank" rel="noopener noreferrer" aria-label="Facebook KAMIS">
+                    <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.tiktok.com/@kamisciagro" target="_blank" rel="noopener noreferrer" aria-label="TikTok KAMIS">
+                    <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

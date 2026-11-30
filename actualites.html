@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actualités & Médias | KAMIS CI-SA</title>
+    <meta name="description" content="Suivez l'actualité de KAMIS CI-SA : actions terrain, innovations agricoles, partenariats et parutions du journal KAMIS INFOS.">
+    <meta property="og:title" content="Actualités & Médias | KAMIS CI-SA">
+    <meta property="og:description" content="Suivez nos actions sur le terrain, nos innovations et nos publications.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="logo-kamis.jpg" type="image/jpeg">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" aria-label="Accueil KAMIS CI-SA">
+                <img src="logo-kamis.jpg" alt="Logo KAMIS CI-SA">
+            </a>
+            <nav class="nav-links" id="nav-links" aria-label="Navigation principale">
+                <a href="index.html">Accueil</a>
+                <a href="apropos.html">Institution</a>
+                <a href="expertises.html">Expertises</a>
+                <a href="projets.html">Projets</a>
+                <a href="actualites.html" class="active" aria-current="page">Actualités</a>
+                <a href="contact.html" class="nav-btn">Contact</a>
+            </nav>
+            <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1>Actualités & Agroforesterie</h1>
+            <p>Suivez nos actions sur le terrain, nos innovations et nos publications.</p>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container grid-2">
+
+            <!-- Colonne de gauche : Articles -->
+            <div class="reveal">
+                <h2 class="section-title" style="font-size: 2rem;">Exemples d'articles</h2>
+                <div class="separateur separateur-left"></div>
+
+                <div class="article-list">
+                    <a href="#article-palmier" class="article-card" data-article="palmier" role="button" aria-haspopup="dialog" aria-controls="reader-panel" aria-label="Lire : Le rôle du palmier à huile dans l'agroforesterie durable">
+                        <div class="article-icon"><i class="fa-solid fa-leaf" aria-hidden="true"></i></div>
+                        <div>
+                            <h3>Le rôle du palmier à huile dans l'agroforesterie durable</h3>
+                            <span class="read-more">À lire <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                        </div>
+                    </a>
+                    <a href="#article-reboisement" class="article-card" data-article="reboisement" role="button" aria-haspopup="dialog" aria-controls="reader-panel" aria-label="Lire : Pourquoi le reboisement est essentiel">
+                        <div class="article-icon"><i class="fa-solid fa-tree" aria-hidden="true"></i></div>
+                        <div>
+                            <h3>Pourquoi le reboisement est essentiel</h3>
+                            <span class="read-more">À lire <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                        </div>
+                    </a>
+                    <a href="#article-terrain" class="article-card" data-article="terrain" role="button" aria-haspopup="dialog" aria-controls="reader-panel" aria-label="Lire : Actions terrain de KAMIS CI-SA">
+                        <div class="article-icon"><i class="fa-solid fa-seedling" aria-hidden="true"></i></div>
+                        <div>
+                            <h3>Actions terrain de KAMIS CI-SA</h3>
+                            <span class="read-more">À lire <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                        </div>
+                    </a>
+                    <a href="#article-innovations" class="article-card" data-article="innovations" role="button" aria-haspopup="dialog" aria-controls="reader-panel" aria-label="Lire : Innovations agricoles">
+                        <div class="article-icon"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i></div>
+                        <div>
+                            <h3>Innovations agricoles</h3>
+                            <span class="read-more">À lire <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Colonne de droite : Partenaires -->
+            <div class="reveal reveal-delay-2">
+                <h2 class="section-title" style="font-size: 2rem;">Nos partenaires et communautés</h2>
+                <div class="separateur separateur-left"></div>
+
+                <p class="mb-30" style="font-size: 1.1rem;">KAMIS CI-SA travaille en collaboration avec :</p>
+
+                <ul class="partner-list-modern">
+                    <li><i class="fa-solid fa-handshake" aria-hidden="true"></i> Coopératives agricoles</li>
+                    <li><i class="fa-solid fa-house-chimney" aria-hidden="true"></i> Communautés rurales</li>
+                    <li><i class="fa-solid fa-earth-africa" aria-hidden="true"></i> ONG environnementales</li>
+                    <li><i class="fa-solid fa-building-columns" aria-hidden="true"></i> Institutions publiques et privées</li>
+                </ul>
+
+                <div class="vision-box mt-30" style="border-left-color: var(--vert-profond); background: rgba(46, 125, 50, 0.05);">
+                    <p style="font-style: italic; font-weight: 500;">"Ces partenariats garantissent la durabilité et l'impact positif de nos projets."</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section-padding bg-gris">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <h2 class="section-title">Le Journal "KAMIS INFOS"</h2>
+                <div class="separateur"></div>
+                <p class="section-subtitle">Retrouvez nos parutions périodiques et téléchargez nos éditions.</p>
+            </div>
+
+            <div class="journal-grid reveal">
+                <div class="journal-card">
+                    <div class="journal-cover"><i class="fa-regular fa-newspaper" aria-hidden="true"></i></div>
+                    <div class="journal-info">
+                        <h4>Parution N°1</h4>
+                        <p>01 Février 2026</p>
+                        <a href="#" class="btn-download">Lire le PDF</a>
+                    </div>
+                </div>
+                <div class="journal-card">
+                    <div class="journal-cover"><i class="fa-regular fa-newspaper" aria-hidden="true"></i></div>
+                    <div class="journal-info">
+                        <h4>Parution N°2</h4>
+                        <p>01 Avril 2026</p>
+                        <a href="#" class="btn-download">Lire le PDF</a>
+                    </div>
+                </div>
+                <div class="journal-card">
+                    <div class="journal-cover"><i class="fa-regular fa-newspaper" aria-hidden="true"></i></div>
+                    <div class="journal-info">
+                        <h4>Parution N°3</h4>
+                        <p>01 Juin 2026</p>
+                        <a href="#" class="btn-download">Lire le PDF</a>
+                    </div>
+                </div>
+                <div class="journal-card">
+                    <div class="journal-cover"><i class="fa-regular fa-newspaper" aria-hidden="true"></i></div>
+                    <div class="journal-info">
+                        <h4>Parution N°4</h4>
+                        <p>01 Août 2026</p>
+                        <a href="#" class="btn-download">Lire le PDF</a>
+                    </div>
+                </div>
+                <div class="journal-card">
+                    <div class="journal-cover"><i class="fa-regular fa-newspaper" aria-hidden="true"></i></div>
+                    <div class="journal-info">
+                        <h4>Parution N°5</h4>
+                        <p>01 Octobre 2026</p>
+                        <a href="#" class="btn-download">Lire le PDF</a>
+                    </div>
+                </div>
+                <div class="journal-card">
+                    <div class="journal-cover"><i class="fa-regular fa-newspaper" aria-hidden="true"></i></div>
+                    <div class="journal-info">
+                        <h4>Parution N°6</h4>
+                        <p>01 Décembre 2026</p>
+                        <a href="#" class="btn-download">Lire le PDF</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- PANNEAU DE LECTURE (s'ouvre sur le côté) -->
+    <div class="reader-overlay" id="reader-overlay" hidden></div>
+    <aside class="reader-panel" id="reader-panel" role="dialog" aria-modal="true" aria-labelledby="reader-title" aria-hidden="true" tabindex="-1">
+        <div class="reader-bar">
+            <span class="reader-tag"><i class="fa-solid fa-newspaper" aria-hidden="true"></i> Actualités KAMIS</span>
+            <button type="button" class="reader-close" id="reader-close" aria-label="Fermer la lecture"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+        </div>
+        <div class="reader-scroll" id="reader-scroll">
+            <div id="reader-content"></div>
+        </div>
+        <div class="reader-nav">
+            <button type="button" id="reader-prev"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Précédent</button>
+            <button type="button" id="reader-next">Suivant <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+        </div>
+    </aside>
+
+    <!-- =====================================================
+         CONTENU DES ARTICLES
+         Pour modifier un article : changez simplement le texte
+         entre les balises <h2>, <h3>, <p>, <li>.
+         Ne touchez pas aux mots entre < > ni aux id="...".
+         ===================================================== -->
+
+    <!-- ARTICLE 1 : PALMIER À HUILE -->
+    <template id="article-palmier">
+        <img class="reader-cover" src="expertise-palmier.jpg" alt="Plantation de palmier à huile" loading="lazy">
+        <div class="reader-meta"><span>Agroforesterie</span><span>Lecture : 3 min</span></div>
+        <h2 id="reader-title">Le rôle du palmier à huile dans l'agroforesterie durable</h2>
+        <p class="reader-lead">Longtemps associé à la déforestation, le palmier à huile peut pourtant devenir un allié de la forêt lorsqu'il est cultivé intelligemment. C'est le pari de KAMIS CI-SA.</p>
+
+        <h3>Un palmier, mais pas seul</h3>
+        <p>Dans une plantation classique, le palmier à huile occupe seul la parcelle. Chez KAMIS CI-SA, nous faisons autrement : le palmier est planté au milieu d'arbres forestiers et de cultures associées. Cette association imite le fonctionnement d'un écosystème naturel, où chaque plante apporte quelque chose aux autres.</p>
+
+        <h3>Produire sans déforestation</h3>
+        <p>Notre vision est claire : produire du palmier à huile <strong>sans abattre la forêt</strong>. Nous installons nos plantations sur des terres déjà ouvertes ou dégradées, et nous y réintroduisons des arbres pour redonner de la vie aux sols.</p>
+
+        <h3>Les bénéfices de ce modèle</h3>
+        <ul>
+            <li><strong>Des sols plus riches :</strong> les arbres associés restituent de la matière organique et protègent la terre contre l'érosion.</li>
+            <li><strong>Plus de résistance au climat :</strong> l'ombre et la diversité des plantes limitent les effets de la sécheresse et des fortes pluies.</li>
+            <li><strong>Des revenus diversifiés :</strong> les cultures associées offrent aux familles d'autres sources de revenus que le seul palmier.</li>
+            <li><strong>Plus de biodiversité :</strong> insectes, oiseaux et petits animaux retrouvent un habitat.</li>
+        </ul>
+
+        <blockquote>Un bon palmier à huile, c'est d'abord un bon sol et de bons voisins.</blockquote>
+
+        <h3>Une démarche rigoureuse</h3>
+        <p>Tout commence par une sélection rigoureuse des plants, suivie de techniques culturales modernes et d'un entretien régulier des parcelles. Nous travaillons main dans la main avec les coopératives et les communautés locales afin que les bénéfices de la plantation profitent aussi à ceux qui vivent à proximité.</p>
+        <p>En associant performance agricole et protection de l'environnement, le palmier à huile peut ainsi contribuer à un développement rural réellement durable en Côte d'Ivoire.</p>
+    </template>
+
+    <!-- ARTICLE 2 : REBOISEMENT -->
+    <template id="article-reboisement">
+        <img class="reader-cover" src="expertise-reboisement.jpg" alt="Pépinière forestière de KAMIS CI-SA" loading="lazy">
+        <div class="reader-meta"><span>Environnement</span><span>Lecture : 3 min</span></div>
+        <h2 id="reader-title">Pourquoi le reboisement est essentiel</h2>
+        <p class="reader-lead">Planter un arbre est un geste simple. Reboiser une forêt, c'est un engagement de plusieurs années pour les sols, l'eau, le climat et les communautés.</p>
+
+        <h3>Une forêt qui recule</h3>
+        <p>En Côte d'Ivoire comme ailleurs, le couvert forestier a fortement diminué sous la pression des cultures, de l'exploitation du bois et des feux. Quand les arbres disparaissent, la terre s'appauvrit, les sols sont emportés par la pluie et les rivières s'assèchent plus vite.</p>
+
+        <h3>Ce que le reboisement répare</h3>
+        <ul>
+            <li><strong>Les sols :</strong> les racines retiennent la terre et limitent l'érosion.</li>
+            <li><strong>L'eau :</strong> la forêt favorise l'infiltration de la pluie et protège les sources.</li>
+            <li><strong>Le climat :</strong> les arbres stockent du carbone et rafraîchissent l'air.</li>
+            <li><strong>La biodiversité :</strong> les animaux et les plantes retrouvent un milieu de vie.</li>
+        </ul>
+
+        <h3>La méthode KAMIS CI-SA</h3>
+        <p>Nous privilégions les <strong>essences locales</strong>, adaptées au climat et aux sols du pays. Elles sont d'abord élevées en pépinière : les jeunes plants (sauvageons) y sont repiqués, arrosés et suivis jusqu'à leur reprise végétative, avant d'être mis en terre. Chaque lot est identifié par une fiche indiquant l'essence, sa provenance, la quantité et les dates de repiquage.</p>
+        <p>Cette traçabilité nous permet de mesurer ce que nous plantons et de suivre la croissance de chaque parcelle.</p>
+
+        <blockquote>Chaque hectare planté est pensé pour contribuer positivement au climat, aux sols et aux communautés.</blockquote>
+
+        <h3>Un travail de longue haleine</h3>
+        <p>Le reboisement ne s'arrête pas le jour de la plantation. Il faut arroser, entretenir, protéger les jeunes arbres et associer les populations riveraines. C'est pourquoi nous intégrons une dimension de reboisement dans chacun de nos projets.</p>
+    </template>
+
+    <!-- ARTICLE 3 : ACTIONS TERRAIN -->
+    <template id="article-terrain">
+        <img class="reader-cover" src="projet-bolo-est.jpg" alt="Lancement des activités de reboisement dans l'agro-forêt de Bolo-Ouest" loading="lazy">
+        <div class="reader-meta"><span>Terrain</span><span>27 août 2026</span></div>
+        <h2 id="reader-title">Actions terrain : lancement du reboisement à Bolo-Ouest</h2>
+        <p class="reader-lead">Le 27 août 2026, KAMIS CI-SA a lancé les activités de reboisement d'un bloc de 200 hectares dans l'agro-forêt de Bolo-Ouest.</p>
+
+        <h3>Une cérémonie de lancement</h3>
+        <p>La cérémonie, présidée par Monsieur le Ministre Jacques Assahoré Konan, a réuni des représentants des autorités, des agents des Eaux et Forêts et de la SODEFOR, ainsi que des partenaires et des membres de l'équipe KAMIS CI-SA. Elle a marqué le début officiel des plantations du bloc de 200 hectares prévu pour 2026.</p>
+
+        <h3>Des gestes symboliques, un travail concret</h3>
+        <p>Les personnalités présentes ont planté et arrosé les premiers plants, sous le regard des équipes de terrain. Au-delà du symbole, ce lancement s'appuie sur une préparation sérieuse : production de plants en pépinière, balisage des parcelles et mobilisation des équipes.</p>
+        <img class="reader-inline" src="equipe-terrain.jpg" alt="Plantation et arrosage d'un jeune arbre" loading="lazy">
+
+        <h3>Ce que font nos équipes au quotidien</h3>
+        <ul>
+            <li>Produire et entretenir les plants en pépinière</li>
+            <li>Préparer les parcelles et planter</li>
+            <li>Suivre la croissance des jeunes arbres</li>
+            <li>Travailler avec les coopératives et les communautés riveraines</li>
+        </ul>
+
+        <p>Ce lancement illustre notre approche : des réalisations concrètes, structurées et mesurables, menées avec les institutions publiques et les populations locales.</p>
+    </template>
+
+    <!-- ARTICLE 4 : INNOVATIONS AGRICOLES -->
+    <template id="article-innovations">
+        <img class="reader-cover" src="expertise-agroforesterie.jpg" alt="Parcelle agroforestière : palmier, arbres et cultures associées" loading="lazy">
+        <div class="reader-meta"><span>Innovation</span><span>Lecture : 2 min</span></div>
+        <h2 id="reader-title">Innovations agricoles : produire mieux, en respectant la nature</h2>
+        <p class="reader-lead">Innover en agriculture ne veut pas toujours dire utiliser des machines complexes. Souvent, il s'agit de mieux combiner ce que la nature offre déjà.</p>
+
+        <h3>1. Bien choisir les plants</h3>
+        <p>Une plantation réussie commence par de bons plants. Nous sélectionnons rigoureusement nos semences et nos jeunes arbres pour garantir vigueur, productivité et adaptation aux sols.</p>
+
+        <h3>2. Associer les cultures</h3>
+        <p>Nous combinons le palmier à huile avec des arbres forestiers et des cultures associées. Cette diversité protège les sols, répartit les risques et offre aux producteurs plusieurs sources de revenus.</p>
+
+        <h3>3. Des techniques culturales modernes</h3>
+        <p>Préparation du terrain, densité de plantation, entretien et suivi régulier : nous appliquons des méthodes éprouvées pour améliorer les rendements sans épuiser la terre.</p>
+
+        <h3>4. Suivre et mesurer</h3>
+        <p>Chaque lot de plants est identifié et daté. Ce suivi simple permet de mesurer les résultats, de corriger rapidement et de partager des chiffres fiables avec nos partenaires.</p>
+
+        <blockquote>Une agriculture moderne, responsable et rentable : c'est possible quand on travaille avec la nature.</blockquote>
+
+        <p>Ces innovations restent accessibles et reproductibles : elles peuvent être partagées avec les coopératives et les communautés pour que chacun en profite.</p>
+    </template>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">KAMIS <span>CI-SA</span></div>
+            <p>&copy; 2026 KAMIS CI-SA. Tous droits réservés.</p>
+            <div class="social-links">
+                <a href="https://www.facebook.com/Kamiscisa" target="_blank" rel="noopener noreferrer" aria-label="Facebook KAMIS">
+                    <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.tiktok.com/@kamisciagro" target="_blank" rel="noopener noreferrer" aria-label="TikTok KAMIS">
+                    <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

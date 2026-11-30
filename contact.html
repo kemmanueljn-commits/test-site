@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | KAMIS CI-SA</title>
+    <meta name="description" content="Contactez KAMIS CI-SA pour toute demande de partenariat, d'investissement ou d'information sur nos projets agroforestiers en Côte d'Ivoire.">
+    <meta property="og:title" content="Contact | KAMIS CI-SA">
+    <meta property="og:description" content="Travaillons ensemble. Nos équipes vous répondent sous 48h.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="logo-kamis.jpg" type="image/jpeg">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" aria-label="Accueil KAMIS CI-SA">
+                <img src="logo-kamis.jpg" alt="Logo KAMIS CI-SA">
+            </a>
+            <nav class="nav-links" id="nav-links" aria-label="Navigation principale">
+                <a href="index.html">Accueil</a>
+                <a href="apropos.html">Institution</a>
+                <a href="expertises.html">Expertises</a>
+                <a href="projets.html">Projets</a>
+                <a href="actualites.html">Actualités</a>
+                <a href="contact.html" class="nav-btn active" aria-current="page">Contact</a>
+            </nav>
+            <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1>Contactez-nous</h1>
+            <p>Pour toute demande de partenariat, d'investissement ou d'information.</p>
+        </div>
+    </section>
+
+    <section class="section-padding bg-vert">
+        <div class="container contact-grid">
+            <div class="contact-info reveal">
+                <h2 class="section-title text-blanc">Travaillons ensemble.</h2>
+                <p class="section-subtitle text-blanc mb-30" style="font-size: 1.1rem;">Nos équipes sont à votre écoute et vous répondent sous 48h.</p>
+
+                <div class="info-block">
+                    <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                    <div>
+                        <h4>Téléphone</h4>
+                        <p><a href="tel:+2252721711670">27 21 71 16 70</a></p>
+                    </div>
+                </div>
+                <div class="info-block">
+                    <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p><a href="mailto:infos@kamisci-sa.com">infos@kamisci-sa.com</a></p>
+                    </div>
+                </div>
+                <div class="info-block">
+                    <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                    <div>
+                        <h4>Siège social</h4>
+                        <p>01 BP 8696, Abidjan (Zone 4C)</p>
+                    </div>
+                </div>
+
+                <div class="map-wrapper">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d15891.38542295478!2d-3.9709288999999934!3d5.286657800000023!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1skamsis%20ci%20sa!5e0!3m2!1sfr!2sci!4v1795535674010!5m2!1sfr!2sci"
+                        title="Localisation du siège KAMIS CI-SA à Abidjan"
+                        allowfullscreen
+                        loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin">
+                    </iframe>
+                </div>
+            </div>
+
+            <div class="form-container reveal reveal-delay-2">
+                <form action="#" method="POST" novalidate>
+                    <div class="form-group">
+                        <label for="name">Nom &amp; Prénoms *</label>
+                        <input type="text" id="name" name="name" class="form-control"
+                               placeholder="Votre nom" autocomplete="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Adresse Email *</label>
+                        <input type="email" id="email" name="email" class="form-control"
+                               placeholder="votre@email.com" autocomplete="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Votre message *</label>
+                        <textarea id="message" name="message" class="form-control"
+                                  placeholder="Comment pouvons-nous vous aider ?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Envoyer le message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">KAMIS <span>CI-SA</span></div>
+            <p>&copy; 2026 KAMIS CI-SA. Tous droits réservés.</p>
+            <div class="social-links">
+                <a href="https://www.facebook.com/Kamiscisa" target="_blank" rel="noopener noreferrer" aria-label="Facebook KAMIS">
+                    <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.tiktok.com/@kamisciagro" target="_blank" rel="noopener noreferrer" aria-label="TikTok KAMIS">
+                    <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

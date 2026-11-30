@@ -1,0 +1,508 @@
+==========================================================
+  GUIDE D'UTILISATION DU SITE KAMIS CI-SA
+  Comment modifier les images, ajouter des documents,
+  du contenu et gérer le site au quotidien
+==========================================================
+
+SOMMAIRE
+--------
+1. Avant de commencer : règles d'or
+2. Structure des dossiers
+3. Remplacer une image
+4. Changer la photo d'un membre de la direction
+5. Ajouter un nouveau membre de la direction
+6. Ajouter un article d'actualité
+7. Ajouter un journal "KAMIS INFOS" (PDF)
+8. Ajouter un projet
+9. Ajouter une expertise
+10. Modifier les coordonnées de contact
+11. Modifier les réseaux sociaux
+12. Modifier le texte d'une page
+13. Sauvegarde et mise en ligne
+14. Que faire en cas de problème
+
+
+==========================================================
+1. AVANT DE COMMENCER : RÈGLES D'OR
+==========================================================
+
+RÈGLE N°1 : TOUJOURS FAIRE UNE COPIE DE SAUVEGARDE
+Avant toute modification, copie le dossier complet du site
+et renomme la copie "sauvegarde-site-AAAA-MM-JJ".
+
+RÈGLE N°2 : NE JAMAIS RENOMMER UN FICHIER HTML
+Les fichiers index.html, apropos.html, expertises.html,
+projets.html, actualites.html et contact.html doivent
+garder EXACTEMENT ces noms. Sinon les liens du menu
+ne fonctionneront plus.
+
+RÈGLE N°3 : MODIFIER AVEC UN ÉDITEUR DE TEXTE
+Pour modifier un fichier .html, n'utilise PAS Word.
+Utilise :
+  - Bloc-notes (Windows) : clic droit > Ouvrir avec > Bloc-notes
+  - Notepad++ (gratuit, recommandé)
+  - VS Code (gratuit)
+  - TextEdit (Mac) en mode "texte brut"
+
+RÈGLE N°4 : UNE IMAGE = UN NOM UNIQUE
+Deux images ne doivent JAMAIS avoir le même nom dans le
+même dossier. Utilise des noms simples, sans accents,
+sans espaces, sans majuscules, par exemple :
+  - logo-kamis.jpg
+  - equipe-direction.jpg
+  - projet-bolo-est.jpg
+
+Formats acceptés pour le web : .jpg .png .webp
+Taille recommandée : moins de 500 Ko par image
+Largeur maximale : 1920 pixels
+
+
+==========================================================
+2. STRUCTURE DES DOSSIERS
+==========================================================
+
+Le site doit ressembler à ça :
+
+  mon-site-kamis/
+  │
+  ├── index.html              ← page d'accueil
+  ├── apropos.html            ← page institution
+  ├── expertises.html         ← page expertises
+  ├── projets.html            ← page projets
+  ├── actualites.html         ← page actualités
+  ├── contact.html            ← page contact
+  ├── style.css               ← mise en forme (ne pas toucher sauf besoin)
+  ├── script.js               ← animations (ne pas toucher sauf besoin)
+  ├── GUIDE-KAMIS.txt         ← ce fichier
+  │
+  ├── logo-kamis.jpg          ← le logo
+  ├── fond-accueil.jpg        ← image de fond page d'accueil
+  ├── institution-terrain.jpg ← photo page institution
+  ├── expertise-palmier.jpg   ← photo expertise 1
+  ├── expertise-reboisement.jpg ← photo expertise 2
+  ├── expertise-agroforesterie.jpg ← photo expertise 3
+  ├── projet-bolo-est.jpg     ← photo projet 1
+  │
+  └── documents/              ← (à créer si absent)
+      ├── kamis-infos-n1.pdf
+      ├── kamis-infos-n2.pdf
+      └── ...
+
+
+==========================================================
+3. REMPLACER UNE IMAGE (MÉTHODE SIMPLE)
+==========================================================
+
+Exemple : remplacer la photo "institution-terrain.jpg" par
+une autre photo de la même nature.
+
+ÉTAPE 1 : Prépare ta nouvelle photo
+  - Renomme-la EXACTEMENT "institution-terrain.jpg"
+  - Assure-toi qu'elle est en .jpg (pas .jpeg, pas .png)
+
+ÉTAPE 2 : Ouvre le dossier du site sur ton ordinateur
+
+ÉTAPE 3 : Supprime l'ancienne image
+  (ou déplace-la ailleurs pour la garder en sauvegarde)
+
+ÉTAPE 4 : Copie ta nouvelle image dans le dossier
+
+ÉTAPE 5 : Ouvre le site dans ton navigateur
+  (double-clic sur index.html)
+  La nouvelle image apparaît automatiquement.
+
+⚠️ Le nom doit être IDENTIQUE, majuscules/minuscules
+   incluses. "Logo-Kamis.jpg" ≠ "logo-kamis.jpg".
+
+
+==========================================================
+4. REMPLACER UNE IMAGE (MÉTHODE AVANCÉE)
+==========================================================
+
+Si tu veux GARDER le nom de l'ancienne photo (par exemple
+tu veux que ton fichier s'appelle "photo-direction.jpg"
+et pas "institution-terrain.jpg"), tu dois modifier le
+code HTML.
+
+ÉTAPE 1 : Ouvre le fichier apropos.html avec le Bloc-notes
+
+ÉTAPE 2 : Cherche la ligne (Ctrl+F) :
+    <img src="institution-terrain.jpg" ...
+
+ÉTAPE 3 : Remplace le nom entre guillemets :
+    <img src="photo-direction.jpg" ...
+
+ÉTAPE 4 : Enregistre (Ctrl+S) et recharge la page dans
+  ton navigateur (F5).
+
+
+==========================================================
+5. CHANGER LA PHOTO D'UN MEMBRE DE LA DIRECTION
+==========================================================
+
+Toutes les photos de direction sont dans apropos.html.
+
+ÉTAPE 1 : Ouvre apropos.html avec le Bloc-notes
+
+ÉTAPE 2 : Cherche (Ctrl+F) le nom du membre, par exemple
+    "KOFFI KOFFI"
+
+ÉTAPE 3 : Juste au-dessus, tu verras :
+    <img src="https://images.unsplash.com/photo-1560250097...
+         alt="Portrait de M. KOFFI KOFFI" loading="lazy">
+
+ÉTAPE 4 : Remplace l'adresse "https://images.unsplash..."
+  par le chemin de ta photo :
+    <img src="photo-koffi.jpg"
+         alt="Portrait de M. KOFFI KOFFI" loading="lazy">
+
+  (Assure-toi que "photo-koffi.jpg" est bien dans le
+   dossier du site.)
+
+ÉTAPE 5 : Enregistre et recharge la page.
+
+CONSEIL PHOTO :
+  - Format portrait (carré ou légèrement vertical)
+  - Taille minimum : 400 x 400 pixels
+  - Photo nette, visage bien visible
+  - Demande toujours l'accord écrit de la personne
+    (droit à l'image)
+
+
+==========================================================
+6. AJOUTER UN NOUVEAU MEMBRE DE LA DIRECTION
+==========================================================
+
+ÉTAPE 1 : Prépare la photo, nomme-la par exemple
+    photo-nouveau-membre.jpg
+  et place-la dans le dossier du site.
+
+ÉTAPE 2 : Ouvre apropos.html avec le Bloc-notes
+
+ÉTAPE 3 : Cherche la ligne :
+    <!-- Membre 10 -->
+
+ÉTAPE 4 : Juste APRÈS le bloc du Membre 10 (après la
+  balise </div> qui le ferme), copie-colle ce bloc :
+
+    <!-- Membre 11 -->
+    <div class="team-member reveal">
+        <div class="team-img">
+            <img src="photo-nouveau-membre.jpg"
+                 alt="Portrait de M. NOUVEAU NOM" loading="lazy">
+        </div>
+        <h4>M. NOUVEAU NOM</h4>
+        <p>Son Poste</p>
+    </div>
+
+ÉTAPE 5 : Remplace :
+  - "photo-nouveau-membre.jpg" par le vrai nom du fichier
+  - "M. NOUVEAU NOM" par le vrai nom
+  - "Son Poste" par le vrai poste
+
+ÉTAPE 6 : Enregistre et recharge la page.
+
+REMARQUE : l'ordre d'affichage suit l'ordre du HTML.
+  Si tu veux qu'il apparaisse plus haut, place le bloc
+  plus haut dans le fichier.
+
+
+==========================================================
+7. AJOUTER UN ARTICLE D'ACTUALITÉ
+==========================================================
+
+Les articles sont dans actualites.html, dans la section
+"article-list".
+
+ÉTAPE 1 : Ouvre actualites.html avec le Bloc-notes
+
+ÉTAPE 2 : Cherche (Ctrl+F) :
+    <div class="article-list">
+
+ÉTAPE 3 : Juste après cette ligne, copie-colle un des
+  blocs existants pour en créer un nouveau, par exemple :
+
+    <a href="article-nouveau.html" class="article-card"
+       aria-label="Lire : Le titre de mon article">
+        <div class="article-icon">
+            <i class="fa-solid fa-seedling" aria-hidden="true"></i>
+        </div>
+        <div>
+            <h3>Le titre de mon article</h3>
+            <span class="read-more">
+                À lire <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </span>
+        </div>
+    </a>
+
+ÉTAPE 4 : Adapte :
+  - "article-nouveau.html" → l'adresse de ton article
+  - "Le titre de mon article" → ton vrai titre (2 endroits :
+     dans aria-label et dans <h3>)
+
+ÉTAPE 5 : Choisis une icône parmi :
+    fa-leaf       (feuille)
+    fa-tree       (arbre)
+    fa-seedling   (pousse)
+    fa-lightbulb  (ampoule / innovation)
+    fa-water      (goutte d'eau)
+    fa-handshake  (partenariat)
+    fa-newspaper  (journal)
+
+ÉTAPE 6 : Enregistre et recharge.
+
+IMPORTANT : si tu n'as pas encore de vraie page d'article,
+  tu peux mettre href="#" (le lien ne mènera nulle part).
+  Mieux : crée une page article-nouveau.html en copiant
+  actualites.html et en changeant le contenu du milieu.
+
+
+==========================================================
+8. AJOUTER UN JOURNAL "KAMIS INFOS" (PDF)
+==========================================================
+
+ÉTAPE 1 : Crée un dossier "documents" dans le dossier
+  du site (s'il n'existe pas encore).
+
+ÉTAPE 2 : Place ton PDF dedans, nomme-le par exemple :
+    documents/kamis-infos-n7.pdf
+
+ÉTAPE 3 : Ouvre actualites.html avec le Bloc-notes
+
+ÉTAPE 4 : Cherche :
+    <div class="journal-grid">
+
+ÉTAPE 5 : Copie-colle un bloc "journal-card" existant
+  pour en créer un nouveau, par exemple :
+
+    <!-- Parution 7 -->
+    <div class="journal-card">
+        <div class="journal-cover">
+            <i class="fa-regular fa-newspaper" aria-hidden="true"></i>
+        </div>
+        <div class="journal-info">
+            <h4>Parution N°7</h4>
+            <p>01 Février 2027</p>
+            <a href="documents/kamis-infos-n7.pdf"
+               class="btn-download"
+               target="_blank"
+               rel="noopener">Lire le PDF</a>
+        </div>
+    </div>
+
+ÉTAPE 6 : Adapte le numéro, la date, et le nom du PDF.
+
+ÉTAPE 7 : Enregistre et recharge.
+
+CONSEIL : compresse ton PDF (petitpdf.com ou ilovepdf.com)
+  pour qu'il pèse moins de 5 Mo. Sinon le téléchargement
+  sera lent pour les visiteurs.
+
+
+==========================================================
+9. AJOUTER UN PROJET
+==========================================================
+
+ÉTAPE 1 : Prépare une photo du projet, par exemple :
+    projet-nouveau.jpg (format paysage, 800x600 min.)
+
+ÉTAPE 2 : Ouvre projets.html avec le Bloc-notes
+
+ÉTAPE 3 : Cherche :
+    <div class="grid-3">
+
+ÉTAPE 4 : Copie-colle un bloc "project-card" existant :
+
+    <div class="project-card reveal">
+        <img src="projet-nouveau.jpg"
+             alt="Projet Nouveau" loading="lazy">
+        <div class="project-overlay">
+            <span>Statut du projet</span>
+            <h3>Projet NOUVEAU</h3>
+        </div>
+    </div>
+
+ÉTAPE 5 : Adapte :
+  - "projet-nouveau.jpg" → nom de ta photo
+  - "Statut du projet" → ex : "En cours", "Terminé"
+  - "Projet NOUVEAU" → nom du projet
+
+ÉTAPE 6 : Enregistre et recharge.
+
+REMARQUE : la grille affiche 3 projets par ligne.
+  Si tu en ajoutes 4, il passera automatiquement sur
+  une 2e ligne. Aucun réglage nécessaire.
+
+
+==========================================================
+10. AJOUTER UNE EXPERTISE
+==========================================================
+
+Même principe, dans expertises.html.
+
+ÉTAPE 1 : Prépare une photo (ex : expertise-nouvelle.jpg)
+
+ÉTAPE 2 : Ouvre expertises.html
+
+ÉTAPE 3 : Cherche :
+    <div class="grid-3">
+
+ÉTAPE 4 : Copie-colle un bloc "card" existant :
+
+    <div class="card reveal">
+        <div class="card-img">
+            <img src="expertise-nouvelle.jpg"
+                 alt="Description de l'expertise" loading="lazy">
+        </div>
+        <div class="card-body">
+            <h3>Titre de l'expertise</h3>
+            <p>Description courte de l'expertise.</p>
+            <ul class="card-list">
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Point 1</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Point 2</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Point 3</li>
+            </ul>
+        </div>
+    </div>
+
+ÉTAPE 5 : Adapte les textes et le nom de l'image.
+
+ÉTAPE 6 : Enregistre et recharge.
+
+
+==========================================================
+11. MODIFIER LES COORDONNÉES DE CONTACT
+==========================================================
+
+ÉTAPE 1 : Ouvre contact.html avec le Bloc-notes
+
+ÉTAPE 2 : Cherche (Ctrl+F) :
+    - "27 21 71 16 70"          → numéro de téléphone
+    - "infos@kamisci-sa.com"    → email
+    - "01 BP 8696, Abidjan"     → adresse
+
+ÉTAPE 3 : Remplace par les nouvelles valeurs.
+
+⚠️ ATTENTION : le téléphone est écrit DEUX fois :
+    <a href="tel:+2252721711670">27 21 71 16 70</a>
+  Modifie les deux endroits :
+    - dans le href (format international sans espaces)
+    - dans le texte affiché (format lisible)
+
+⚠️ L'email aussi est écrit DEUX fois :
+    <a href="mailto:infos@kamisci-sa.com">infos@kamisci-sa.com</a>
+  Modifie les deux.
+
+
+==========================================================
+12. MODIFIER LES RÉSEAUX SOCIAUX
+==========================================================
+
+Dans le footer (pied de page) de CHAQUE fichier HTML.
+
+ÉTAPE 1 : Ouvre le fichier HTML concerné
+
+ÉTAPE 2 : Cherche (Ctrl+F) :
+    facebook.com/Kamiscisa
+  ou :
+    tiktok.com/@kamisciagro
+
+ÉTAPE 3 : Remplace l'adresse par la nouvelle.
+
+Comme le footer est répété sur les 6 pages, il faut
+le modifier dans CHACUN des 6 fichiers .html.
+
+
+==========================================================
+13. MODIFIER LE TEXTE D'UNE PAGE
+==========================================================
+
+ÉTAPE 1 : Ouvre le fichier HTML avec le Bloc-notes
+
+ÉTAPE 2 : Repère le texte à changer (Ctrl+F sur un mot
+  qui apparaît dans la page)
+
+ÉTAPE 3 : Modifie UNIQUEMENT le texte situé ENTRE les
+  balises, JAMAIS les balises elles-mêmes.
+
+  ✔ À FAIRE :
+      <p>Ceci est l'ancien texte</p>
+      ↓
+      <p>Ceci est le nouveau texte</p>
+
+  ✘ À NE PAS FAIRE :
+      <p>Ceci est le nouveau texte</p        (balise cassée)
+
+ÉTAPE 4 : Enregistre et recharge.
+
+CONSEIL : si tu ne vois pas le texte dans le navigateur
+  mais qu'il est bien dans le HTML, c'est probablement
+  un cache. Appuie sur Ctrl+F5 (rechargement forcé).
+
+
+==========================================================
+14. SAUVEGARDE ET MISE EN LIGNE
+==========================================================
+
+SAUVEGARDER :
+  - À chaque grosse modification, copie le dossier
+    complet du site sur une clé USB, dans un cloud
+    (Google Drive, OneDrive…) ou dans un dossier
+    "sauvegardes" daté.
+  - Exemple : "sauvegarde-kamis-2026-11-26"
+
+METTRE EN LIGNE (hébergement) :
+  - Si le site est hébergé chez un fournisseur
+    (OVH, Hostinger, Ionos…), utilise son panneau
+    "Gestionnaire de fichiers" ou un client FTP
+    (FileZilla, gratuit).
+  - Envoie tous les fichiers du dossier dans le
+    répertoire "public_html" ou "www" du serveur.
+  - Ne supprime jamais le fichier "index.html" :
+    c'est la page d'accueil par défaut.
+
+
+==========================================================
+15. QUE FAIRE EN CAS DE PROBLÈME
+==========================================================
+
+PROBLÈME : Les images ne s'affichent pas
+  ✔ Vérifie le nom EXACT (majuscules/minuscules)
+  ✔ Vérifie que l'image est dans le même dossier
+    que le HTML (ou dans "documents/")
+  ✔ Vérifie l'extension (.jpg et pas .jpeg)
+  ✔ Ouvre la console (F12) pour voir le message d'erreur
+
+PROBLÈME : La page est blanche après modification
+  ✔ Tu as probablement supprimé une balise par erreur
+  ✔ Restaure la sauvegarde et recommence doucement
+  ✔ Vérifie qu'il y a autant de <div> ouverts que fermés
+
+PROBLÈME : Le menu ne fonctionne plus
+  ✔ Vérifie que les fichiers s'appellent bien
+    index.html, apropos.html, expertises.html,
+    projets.html, actualites.html, contact.html
+  ✔ Aucune majuscule, aucun accent, aucun espace
+
+PROBLÈME : Le site est lent
+  ✔ Compresse les images (tinypng.com, squoosh.app)
+  ✔ Compresse les PDF (ilovepdf.com)
+  ✔ Évite les vidéos lourdes en page d'accueil
+
+PROBLÈME : Les modifications n'apparaissent pas
+  ✔ Fais Ctrl+F5 dans le navigateur (rechargement forcé)
+  ✔ Vide le cache du navigateur
+  ✔ Vérifie que tu as bien enregistré (Ctrl+S) avant
+    de recharger
+
+PROBLÈME : Le formulaire de contact n'envoie rien
+  ✔ C'est normal en local : un formulaire a besoin d'un
+    serveur pour envoyer les emails.
+  ✔ Sur un hébergement PHP, il faut un script mail()
+    ou un service comme Formspree, Netlify Forms, etc.
+  ✔ Demande à ton développeur / hébergeur.
+
+
+==========================================================
+  FIN DU GUIDE — Bonne gestion du site KAMIS CI-SA !
+==========================================================
